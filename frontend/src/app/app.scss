@@ -1,0 +1,35 @@
+* {
+  font-family: Georgia, 'Times New Roman', Times, serif; text-align: center; text-decoration: none; color: rgb(111, 146, 129);
+}
+
+a {
+  display: inline-block; color: rgb(186, 224, 207); transition: color 0.5s ease-in-out, transform 0.5s ease-in-out;
+}
+
+a:hover {
+  color: rgb(163, 195, 181); transform: scale(1.1);
+}
+
+/* Tło popupu */
+.ad-overlay {
+  position: fixed; z-index: 9999; display: flex; justify-content: center; align-items: center; background: rgba(0, 0, 0, 0.65); inset: 0;
+}
+
+/* Okno reklamy */
+.ad-popup {
+  position: relative; width: 90%; max-width: 500px; padding: 8px; border-radius: 8px; background: white; box-shadow: 0 5px 25px rgba(0, 0, 0, 0.4);
+}
+
+/* Obrazek */
+.ad-popup img {
+  display: block; width: 100%; height: auto; border-radius: 5px;
+}
+
+/* Przycisk zamykania */
+.close-ad {
+  position: absolute; top: 3px; right: 3px; z-index: 2; width: 23px; height: 23px; padding: 0; border: none; border-radius: 50%; font-family: Arial, sans-serif; font-size: 17px; line-height: 23px; color: white; background: rgba(0, 0, 0, 0.7); cursor: pointer;
+}
+
+.close-ad:hover {
+  background: black;
+}

@@ -9,4 +9,13 @@ import { RouterOutlet, RouterLink } from '@angular/router';
   templateUrl: './app.html',
 })
 export class App {
+  showAd = false;
+
+  openAd() {
+    this.showAd = true;
+  }
+
+  closeAd() {
+    this.showAd = false;
+  }
 }

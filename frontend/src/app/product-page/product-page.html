@@ -13,7 +13,7 @@
     <h2>{{ product.price }} zł</h2>
     <p>{{ product.description }}</p>
     <p>Ocena: {{ product.rating }} / 5</p>
-    <button (click)="addToCart()">
+    <button (click)="addToCart()" data-testid="dodajDoKoszyka">
   Dodaj do koszyka
 </button>
 
